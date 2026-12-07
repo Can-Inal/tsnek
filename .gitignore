@@ -1,0 +1,87 @@
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/bin/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+compile_commands.json
+CMakeUserPresets.json
+install_manifest.txt
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+/tsnek
+
+# Debugging and profiling
+*.dSYM/
+*.pdb
+*.dmp
+*.stackdump
+*.profraw
+*.profdata
+gmon.out
+vgcore.*
+core
+core.*
+
+# Code coverage
+*.gcno
+*.gcda
+*.gcov
+/coverage/
+
+# Clangd
+.cache/
+.clangd/
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+*.un~
+Session.vim
+.netrwhist
+
+# Other editors and IDEs
+.vscode/
+.idea/
+.vs/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
