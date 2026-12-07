@@ -4,8 +4,6 @@
 
 tsnek is a lightweight, terminal-based implementation of the classic Snake game, written from scratch in modern C++23 without external dependencies.
 
----
-
 *Just one more apple.* 🍎
 
 ## Requirements
